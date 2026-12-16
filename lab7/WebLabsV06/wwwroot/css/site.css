@@ -1,0 +1,23 @@
+header, footer {
+    background-color: #343a40;
+}
+
+.nav-color {
+    color: rgba(255, 255, 255, 0.5)
+}
+
+/* Активный пункт меню (лабораторная работа №3) */
+.navbar-nav .nav-link.active {
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Фиксированный подвал не должен перекрывать содержимое */
+body {
+    min-height: 100vh;
+    padding-bottom: 70px;
+}
+
+.main-content {
+    padding-top: 1.5rem;
+}
