@@ -1,0 +1,11 @@
+@page
+@model WebLabsV06.Areas.Identity.Pages.Account.LogoutModel
+@{
+    ViewData["Title"] = "Выход";
+}
+
+<h2>Выход из системы</h2>
+
+<form method="post" asp-page="./Logout" asp-route-returnurl="@ViewContext.HttpContext.Request.Query["returnurl"]">
+    <button type="submit" class="btn btn-primary">Выйти</button>
+</form>
