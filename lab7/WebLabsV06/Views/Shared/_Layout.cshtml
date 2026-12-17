@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="utf-8" />
@@ -13,30 +13,15 @@
         <div class="container">
             <!-- Панель навигации -->
             <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+                <!-- меню сайта -->
                 <a class="navbar-brand" asp-action="Index" asp-controller="Home">WebLabsV06</a>
                 <div class="navbar-nav">
                     @await Component.InvokeAsync("Menu")
                 </div>
-                <!-- Информация пользователя -->
-                <a asp-controller="Cart" asp-action="Index" class="navbar-text ml-auto">
-                    00,0 руб <i class="fas fa-shopping-cart nav-color"></i> (0)
-                </a>
+                <!-- меню сайта - конец -->
 
-                <div class="dropdown ml-4 nav-color">
-                    <div class="dropdown-toggle" id="dropdownMenuButton"
-                         data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        <img src="~/images/avatar.jpg" width="30" alt="User" class="rounded" />
-                    </div>
-                    <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                        <div class="dropdown-item-text">
-                            <img src="~/images/avatar.jpg" width="50" alt="User" class="rounded" />
-                            user@mail.ru
-                        </div>
-                        <div class="dropdown-divider"></div>
-                        <a class="dropdown-item" asp-controller="Product" asp-action="UserProducts">Мои товары</a>
-                        <a class="dropdown-item" asp-area="Identity" asp-page="/Account/Logout">Log off</a>
-                    </div>
-                </div>
+                <!-- Информация пользователя -->
+                <partial name="_UserPartial" />
                 <!-- Информация пользователя - конец -->
             </nav>
         </div><!-- container - конец -->
@@ -49,9 +34,15 @@
     <footer class="fixed-bottom">
         <div class="navbar navbar-dark navbar-expand-md bg-dark">
             <div class="navbar-nav ml-auto">
-                <a class="nav-item nav-link" href="http://www.facebook.com"><i class="fab fa-facebook-f fa-2x"></i></a>
-                <a class="nav-item nav-link" href="http://www.vk.com"><i class="fab fa-vk fa-2x"></i></a>
-                <a class="nav-item nav-link" href="http://www.twitter.com"><i class="fab fa-twitter fa-2x"></i></a>
+                <a class="nav-item nav-link" href="http://www.facebook.com">
+                    <i class="fab fa-facebook-f fa-2x"></i>
+                </a>
+                <a class="nav-item nav-link" href="http://www.vk.com">
+                    <i class="fab fa-vk fa-2x"></i>
+                </a>
+                <a class="nav-item nav-link" href="http://www.twitter.com">
+                    <i class="fab fa-twitter fa-2x"></i>
+                </a>
             </div>
         </div>
     </footer>
