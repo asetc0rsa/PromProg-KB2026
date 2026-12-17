@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <title>Лабораторная работа №1 - Знакомство с HTML</title>
+    <link href="lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet" />
+    <link href="lib/font-awesome/css/all.css" rel="stylesheet" />
+    <link href="css/site.css" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <!-- Панель навигации -->
+            <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+                <!-- меню сайта -->
+                <a class="navbar-brand badge badge-light" href="lab1.html">Зачетка</a>
+                <div class="navbar-nav">
+                    <a class="nav-item nav-link active" href="lab1.html">Лб 1</a>
+                    <a class="nav-item nav-link" href="/Product">Каталог</a>
+                    <a class="nav-item nav-link" href="/Admin">Администрирование</a>
+                </div>
+                <!-- меню сайта - конец -->
+
+                <!-- Информация пользователя -->
+                <a href="/Cart" class="navbar-text ml-auto">
+                    00,0 руб <i class="fas fa-shopping-cart nav-color"></i> (0)
+                </a>
+
+                <div class="dropdown ml-4 nav-color">
+                    <div class="dropdown-toggle" id="dropdownMenuButton"
+                         data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <img src="images/avatar.jpg" width="30" alt="User" class="rounded" />
+                    </div>
+                    <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                        <div class="dropdown-item-text">
+                            <img src="images/avatar.jpg" width="50" alt="User" class="rounded" />
+                            user@mail.ru
+                        </div>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="/Product/UserProducts">Мои товары</a>
+                        <a class="dropdown-item" href="/Identity/Account/Logout">Log off</a>
+                    </div>
+                </div>
+                <!-- Информация пользователя - конец -->
+            </nav>
+        </div><!-- container - конец -->
+    </header><!-- header - конец -->
+
+    <main class="container main-content">
+        <h1>Лабораторная работа №1</h1>
+        <p class="text-muted">Знакомство с HTML и CSS</p>
+
+        <form method="post">
+            <ol type="A">
+                <li class="mb-3">
+                    <div class="form-row">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="q1" id="q1yes" value="Да" />
+                            <label class="form-check-label" for="q1yes">Да</label>
+                        </div>
+                        <div class="form-check ml-3">
+                            <input class="form-check-input" type="radio" name="q1" id="q1no" value="Нет" />
+                            <label class="form-check-label" for="q1no">Нет</label>
+                        </div>
+                    </div>
+                    <input type="text" class="form-control mt-2" name="text1" placeholder="Введите значение" />
+                </li>
+                <li class="mb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="q2" id="q2" value="true" />
+                        <label class="form-check-label" for="q2">Согласен</label>
+                    </div>
+                    <input type="text" class="form-control mt-2" name="text2" placeholder="Введите значение" />
+                </li>
+                <li class="mb-3">
+                    <input type="text" class="form-control" name="text3" placeholder="Введите значение" />
+                </li>
+                <li class="mb-3">
+                    <input type="email" class="form-control" name="email" placeholder="mail@example.com" />
+                </li>
+            </ol>
+
+            <div class="form-group row">
+                <label for="demoSelect" class="col-sm-3 col-form-label">Список</label>
+                <div class="col-sm-4">
+                    <select class="form-control" id="demoSelect" name="demoSelect">
+                        <option value="1">Item 1</option>
+                        <option value="2">Item 2</option>
+                        <option value="3">Item 3</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Отправить</button>
+        </form>
+    </main>
+
+    <footer class="fixed-bottom">
+        <div class="navbar navbar-dark navbar-expand-md bg-dark">
+            <div class="navbar-nav ml-auto">
+                <a class="nav-item nav-link" href="http://www.facebook.com">
+                    <i class="fab fa-facebook-f fa-2x"></i>
+                </a>
+                <a class="nav-item nav-link" href="http://www.vk.com">
+                    <i class="fab fa-vk fa-2x"></i>
+                </a>
+                <a class="nav-item nav-link" href="http://www.twitter.com">
+                    <i class="fab fa-twitter fa-2x"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="lib/jquery/dist/jquery.js"></script>
+    <script src="lib/bootstrap/dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>

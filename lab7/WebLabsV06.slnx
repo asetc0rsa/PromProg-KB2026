@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WebLabsV06.DAL/WebLabsV06.DAL.csproj" />
+  <Project Path="WebLabsV06/WebLabsV06.csproj" />
+</Solution>
