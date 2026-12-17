@@ -1,5 +1,54 @@
-@{
-    ViewData["Title"] = "Лабораторная работа №1";
+﻿@{
+    ViewData["Title"] = "Лабораторная работа №2";
 }
 
-<h1>Hello World!</h1>
+<h2>@ViewData["Text"]</h2>
+
+<p class="text-muted">
+    Разметка содержимого страницы из лабораторной работы №1,
+    список и список выбора — из лабораторной работы №2.
+</p>
+
+<form method="post">
+    <ol type="A">
+        @for (int i = 1; i < 5; i++)
+        {
+            <li class="mb-3">
+                <div class="form-group row">
+                    <label class="col-sm-3 col-form-label">Элемент @i списка</label>
+                    <div class="col-sm-9">
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio"
+                                   name="radio@i" id="radio@(i)Yes" value="Да" />
+                            <label class="form-check-label" for="radio@(i)Yes">Да</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio"
+                                   name="radio@i" id="radio@(i)No" value="Нет" />
+                            <label class="form-check-label" for="radio@(i)No">Нет</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox"
+                                   name="check@i" id="check@i" value="true" />
+                            <label class="form-check-label" for="check@i">Выбрано</label>
+                        </div>
+                        <input type="text" class="form-control mt-2"
+                               name="text@i" placeholder="Введите значение" />
+                    </div>
+                </div>
+            </li>
+        }
+    </ol>
+
+    <div class="form-group row">
+        <label class="col-sm-3 col-form-label" for="demoSelect">Список (SelectList)</label>
+        <div class="col-sm-4">
+            <select class="form-control" id="demoSelect" name="demoSelect"
+                    asp-items="@(ViewData["Lst"] as SelectList)">
+                <option value="">-- выберите_item --</option>
+            </select>
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Отправить</button>
+</form>
